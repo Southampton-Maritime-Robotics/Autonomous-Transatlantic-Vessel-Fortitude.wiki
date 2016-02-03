@@ -1,6 +1,6 @@
 Welcome to the Autonomous-Transatlantic-Vessel-Fortitude wiki!
 
-# BBB Up and Running
+# BBB & ROS Up and Running
 
 by Carlos Losada de la Lastra ([carlosloslas](https://github.com/carlosloslas))
 
@@ -8,8 +8,23 @@ For various reasons the 2015-16 edition of the Fortitude ASV has had to reinstal
 
 The team needs to be able to read voltage and current drawn by the various components within the circuit of the ASV. This is crucial in order to quantify the improvements in resistance of the vessel once the new strut fairings and rudders have been installed.
 
-**Now, lets get going with the actual subject:**
+The aim of this wiki page is to publish the steps needed to have ROS running on Ubuntu with the ability to read the voltages and currents using the INA169 from ardafruit. The reading will be done using the BBB's Ain pins and the [adafruit library](https://github.com/adafruit/adafruit-beaglebone-io-python). The library can only be called from, as per today, the `root` user adding a bit of complexity to the process.
 
 A few notes/assumptions within what I am about to do:
 
-1. I will be carrying all the work from a ubuntu 14.04
+1. I will be carrying all the work from a Ubuntu virtual machine. The virtualmachine is running from VirtualBox, which I run on my Mac. The info on my Ubuntu is shown bellow:
+
+    ```
+    $ lsb_release -a
+    No LSB modules are available.
+    Distributor ID:	Ubuntu
+    Description:	Ubuntu 14.04.3 LTS
+    Release:	        14.04
+    Codename:	        trusty
+    ```
+
+2. The BBB I am using is a *revision c* manufactured by *element 14*. This wiki is being written as I go through this and have just open the BBB. So any pre-installed software will be of default to this revision of the BBB.
+
+**Now, lets get going with the actual subject:**
+
+
