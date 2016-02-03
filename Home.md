@@ -27,4 +27,27 @@ A few notes/assumptions within what I am about to do:
 
 **Now, lets get going with the actual subject:**
 
+(
+
+If you fancy a bit of tinkering I would recommend accessing the BBB as it is, both to gain practice and to see what it ships as its default software. If you don't fancy it, jut keep on reading and perhaps skips this.
+
+BBB ships default with *Debian GNU/Linux 7*. The first time you can simply:
+
+    $ ssh root@192.168.7.2
+
+And you will be prompted with the following:
+
+    Debian GNU/Linux 7
+    
+    BeagleBoard.org Debian Image 2015-03-01
+    
+    Support/FAQ: http://elinux.org/Beagleboard:BeagleBoneBlack_Debian
+    
+    default username:password is [debian:temppwd]
+
+I encourage you to fiddle around with the system and better understand the Debian OS by reading from all the endless bogs and forums out in the web. 
+)
+
+Continuing with the aim of this wiki I have downloaded Ubuntu 14.04.3 LTS from the [ubuntu download site](http://www.ubuntu.com/download/desktop/). The next step is to install it on the BBB:
+
 
