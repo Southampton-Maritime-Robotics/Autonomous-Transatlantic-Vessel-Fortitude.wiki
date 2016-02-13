@@ -50,7 +50,7 @@ I encourage you to fiddle around with the system and better understand the Debia
 
 ### Installing Ubuntu into the BBB
 
-(Inintially written by Gilberto Besana and some details added by C.Losada)
+(Inintially written by [Gilberto Besana](https://github.com/gilbertobesana) and some details added by C.Losada)
 
 Installation of Ubuntu on the BBB was performed in the following steps:
 
