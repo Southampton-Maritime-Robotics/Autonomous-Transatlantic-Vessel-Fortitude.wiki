@@ -54,7 +54,9 @@ Continuing with the aim of this wiki I have downloaded Ubuntu 14.04.3 LTS from t
 
 Installation of Ubuntu on the BBB was performed in the following steps:
 
+(Inintially written by Gilberto Besana and edited by C.Losada)
 1. The Ubuntu image was downloaded on the computer from this link: https://rcn-ee.com/rootfs/2016-01-14/elinux/ubuntu-xenial-console-armhf-2016-01-14.tar.xz
 2. This image is then flashed in the micro-sd card from the computer. This can be done via any OS (Mac, Linux or Windows).
 3. The micro-sd is then inserted in the BBB in its appropriate slot.
 4. The user-boot button, on the BBB, needs to be pressed down before powering the BBB. Once power is given the 4 LED lights next to the Ethernet port will start to flash. The process is completed once all 4 LED lights will stay lit at the same time. The process should require 5-10 minutes and once this is completed the OS should be appropriately flashed in the eMMC. 
+5. The BBB will need to be restarted twice. On the first restart the BB will complete the installation and will be seen by the host computer. On the second one the host computer will be able to recognize the BBB and successfully connect to the BBB.
