@@ -65,9 +65,11 @@ Installation of Ubuntu on the BBB was performed in the following steps:
 To provide internet connection through the USB the following commands are given:
 
 1. From the Ubuntu terminal:
-    +  sudo iptables -A POSTROUTING -t nat -j MASQUERADE
-    +  sudo echo 1 | sudo tee /proc/sys/net/ipv4/ip_forward > /dev/null
-    
+    ```                   
+    sudo iptables -A POSTROUTING -t nat -j MASQUERADE
+    sudo echo 1 | sudo tee /proc/sys/net/ipv4/ip_forward > /dev/null
+    ```                   
+
 2. On the BBB:
 
     ```                   
@@ -82,8 +84,11 @@ The ROS environment website can be found [here](http://www.ros.org). ROS Indigo 
 
     
 1. The kernel version needs to be checked. If this is above version 3.8 it needs to be downgraded, following this command:
-    + apt-get update && apt-get install linux-image-3.8.13-bone70
-    + reboot
+    ```                   
+    apt-get update && apt-get install linux-image-3.8.13-bone70
+    reboot
+    ```                   
+
     
 2. The following github page shows the rest of the steps to install PyBBIO: 
     https://github.com/graycatlabs/PyBBIO/wiki/Installing-PyBBIO
