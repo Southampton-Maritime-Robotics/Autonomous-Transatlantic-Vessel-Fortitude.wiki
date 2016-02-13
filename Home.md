@@ -64,4 +64,4 @@ Installation of Ubuntu on the BBB was performed in the following steps:
 
 ### Installing ROS
 
-The ROS envionment website can be found [here](http://www.ros.org). The instalation of ROS was carried out following [this](http://wiki.ros.org/jade/Installation/Ubuntu) guide.
+The ROS envionment website can be found [here](http://www.ros.org). The instalation of ROS was carried out following [this](http://wiki.ros.org/indigo/Installation/Ubuntu) guide.
