@@ -64,4 +64,5 @@ Installation of Ubuntu on the BBB was performed in the following steps:
 
 ### Installing ROS
 
-The ROS envionment website can be found [here](http://www.ros.org). The instalation of ROS was carried out following [this](http://wiki.ros.org/indigo/Installation/Ubuntu) guide.
+The ROS environment website can be found [here](http://www.ros.org). ROS Indigo was chosen in order to achieve the most up-to-date and stable distribution. From all the ROS Indigo versions the bare-bone version was chosen in order to keep space used within the internal storage of the BBB to minimumn. The installation of ROS Indigo was carried out following [this](http://wiki.ros.org/indigo/Installation/Ubuntu) guide.
+
