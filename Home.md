@@ -55,6 +55,7 @@ Continuing with the aim of this wiki I have downloaded Ubuntu 14.04.3 LTS from t
 Installation of Ubuntu on the BBB was performed in the following steps:
 
 (Inintially written by Gilberto Besana and edited by C.Losada)
+
 1. The Ubuntu image was downloaded on the computer from this link: https://rcn-ee.com/rootfs/2016-01-14/elinux/ubuntu-xenial-console-armhf-2016-01-14.tar.xz
 2. This image is then flashed in the micro-sd card from the computer. This can be done via any OS (Mac, Linux or Windows).
 3. The micro-sd is then inserted in the BBB in its appropriate slot.
