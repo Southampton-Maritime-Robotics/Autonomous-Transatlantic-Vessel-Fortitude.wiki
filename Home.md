@@ -65,4 +65,17 @@ Installation of Ubuntu on the BBB was performed in the following steps:
 ### Installing ROS
 
 The ROS environment website can be found [here](http://www.ros.org). ROS Indigo was chosen in order to achieve the most up-to-date and stable distribution. From all the ROS Indigo versions the bare-bone version was chosen in order to keep space used within the internal storage of the BBB to minimumn. The installation of ROS Indigo was carried out following [this](http://wiki.ros.org/indigo/Installation/Ubuntu) guide.
+    
+1. The kernel version needs to be checked. It its above version 3.8 this will require to be downgraded, following this command:
+    + apt-get update && apt-get install linux-image-3.8.13-bone70
+    + reboot
+    
+2. The following github page shows the rest of the steps to install PyBBIO: 
+    https://github.com/graycatlabs/PyBBIO/wiki/Installing-PyBBIO
 
+3. In order to install Adafruit BBIO library follow:
+https://learn.adafruit.com/setting-up-io-python-library-on-beaglebone-black/installation-on-ubuntu
+
+4. Finally ROS can be installed following:
+https://github.com/ggallin08/crwucutter_core_bbb/wiki/Installation
+    
