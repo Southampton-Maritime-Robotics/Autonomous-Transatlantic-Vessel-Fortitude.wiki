@@ -69,8 +69,11 @@ To provide internet connection through the USB the following commands are given:
     +  sudo echo 1 | sudo tee /proc/sys/net/ipv4/ip_forward > /dev/null
     
 2. On the BBB:
-    + /sbin/route add default gw 192.168.7.1
-    + echo "nameserver 8.8.8.8" >> /etc/resolv.conf
+
+    ```                   
+    /sbin/route add default gw 192.168.7.1
+    echo "nameserver 8.8.8.8" >> /etc/resolv.conf
+    ```
 
 ### Installing ROS
 
