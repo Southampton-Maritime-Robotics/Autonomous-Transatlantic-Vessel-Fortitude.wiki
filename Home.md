@@ -62,11 +62,23 @@ Installation of Ubuntu on the BBB was performed in the following steps:
 4. The user-boot button, on the BBB, needs to be pressed down before powering the BBB. Once power is given the 4 LED lights next to the Ethernet port will start to flash. The process is completed once all 4 LED lights will stay lit at the same time. The process should require 5-10 minutes and once this is completed the OS should be appropriately flashed in the eMMC. 
 5. The BBB will need to be restarted twice. On the first restart the BB will complete the installation and will be seen by the host computer. On the second one the host computer will be able to recognize the BBB and successfully connect to the BBB.
 
+To provide internet connection through the USB the following commands are given:
+
+1. From the Ubuntu terminal:
+    +  sudo iptables -A POSTROUTING -t nat -j MASQUERADE
+    +  sudo echo 1 | sudo tee /proc/sys/net/ipv4/ip_forward > /dev/null
+    
+2. On the BBB:
+    + /sbin/route add default gw 192.168.7.1
+    + echo "nameserver 8.8.8.8" >> /etc/resolv.conf
+
 ### Installing ROS
 
 The ROS environment website can be found [here](http://www.ros.org). ROS Indigo was chosen in order to achieve the most up-to-date and stable distribution. From all the ROS Indigo versions the bare-bone version was chosen in order to keep space used within the internal storage of the BBB to minimumn. The installation of ROS Indigo was carried out following [this](http://wiki.ros.org/indigo/Installation/Ubuntu) guide.
+
+
     
-1. The kernel version needs to be checked. It its above version 3.8 this will require to be downgraded, following this command:
+1. The kernel version needs to be checked. If this is above version 3.8 it needs to be downgraded, following this command:
     + apt-get update && apt-get install linux-image-3.8.13-bone70
     + reboot
     
