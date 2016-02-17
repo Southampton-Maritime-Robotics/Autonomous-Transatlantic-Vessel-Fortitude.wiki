@@ -27,7 +27,6 @@ A few notes/assumptions within what I am about to do:
 
 **Now, lets get going with the actual subject:**
 
-(
 
 If you fancy a bit of tinkering I would recommend accessing the BBB as it is, both to gain practice and to see what it ships as its default software. If you don't fancy it, jut keep on reading and perhaps skips this.
 
@@ -46,7 +45,7 @@ And you will be prompted with the following:
     default username:password is [debian:temppwd]
 
 I encourage you to fiddle around with the system and better understand the Debian OS by reading from all the endless bogs and forums out in the web. 
-)
+
 
 ### Installing Ubuntu into the BBB
 
